@@ -1,0 +1,5 @@
+outs:
+- md5: 17a213dd3213d94c64f0807281fd69ed
+  size: 119
+  hash: md5
+  path: raw_churn.csv
